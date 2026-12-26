@@ -30,6 +30,11 @@ Native Solutions is a small studio from Ukraine working with clients worldwide. 
 3. A working version you can open and try, not a presentation.
 4. Launch, a walkthrough of how to use everything, and help afterwards.
 
+## Open source
+
+- [telegram-booking-bot](https://github.com/nativesolutions-dev/telegram-booking-bot): a self-hosted Telegram bot for client booking with free slots, reminders and cancellations.
+- [telegram-lead-form](https://github.com/nativesolutions-dev/telegram-lead-form): a website contact form that sends requests straight to Telegram, with spam protection and no CAPTCHA.
+
 ## Find us
 
 [Website](https://nativesolutions.dev/) · [Examples](https://nativesolutions.dev/pryklady/) · [Blog](https://nativesolutions.dev/blog/) · [LinkedIn](https://www.linkedin.com/company/native-solutions-company/) · [Instagram](https://www.instagram.com/native.solutions.official/) · [TikTok](https://www.tiktok.com/@native_solutions) · [Telegram](https://t.me/native_solutions_official) · [Telegram channel](https://t.me/aiworldnetwork) · [GitHub](https://github.com/nativesolutions-dev) · [Google Maps](https://g.page/r/Cab0miJMm5nVEAE)
