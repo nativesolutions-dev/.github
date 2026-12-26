@@ -2,6 +2,17 @@
 
 **Websites, Telegram bots, AI agents and automation for businesses.**
 
+<p>
+  <a href="https://nativesolutions.dev/"><img alt="Website" src="https://img.shields.io/badge/Website-nativesolutions.dev-FFB400?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://t.me/native_solutions_official"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-Write%20us-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
+  <a href="https://www.instagram.com/native.solutions.official/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-native.solutions.official-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://www.tiktok.com/@native_solutions"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@native__solutions-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="https://www.linkedin.com/company/native-solutions-company/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Native%20Solutions-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://t.me/aiworldnetwork"><img alt="Telegram channel" src="https://img.shields.io/badge/Channel-AI%20news-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
+  <a href="https://g.page/r/Cab0miJMm5nVEAE"><img alt="Google Maps" src="https://img.shields.io/badge/Google%20Maps-5.0%20%E2%98%85-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white"></a>
+  <a href="mailto:hello@nativesolutions.dev"><img alt="Email" src="https://img.shields.io/badge/Email-hello@nativesolutions.dev-111111?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
 Native Solutions is a small studio from Ukraine working with clients worldwide. We build tools that take routine work off business owners: websites that bring in requests, bots that book clients and send reminders, AI assistants that answer customers at any hour, and brand identity that makes a business recognisable.
 
 ## What we do
@@ -21,7 +32,7 @@ Native Solutions is a small studio from Ukraine working with clients worldwide. 
 
 ## Find us
 
-[Website](https://nativesolutions.dev/) · [Examples](https://nativesolutions.dev/pryklady/) · [Blog](https://nativesolutions.dev/blog/) · [LinkedIn](https://www.linkedin.com/company/native-solutions-company/) · [Instagram](https://www.instagram.com/native.solutions.official/) · [TikTok](https://www.tiktok.com/@native_solutions) · [Telegram](https://t.me/native_solutions_official) · [Google Maps](https://g.page/r/Cab0miJMm5nVEAE)
+[Website](https://nativesolutions.dev/) · [Examples](https://nativesolutions.dev/pryklady/) · [Blog](https://nativesolutions.dev/blog/) · [LinkedIn](https://www.linkedin.com/company/native-solutions-company/) · [Instagram](https://www.instagram.com/native.solutions.official/) · [TikTok](https://www.tiktok.com/@native_solutions) · [Telegram](https://t.me/native_solutions_official) · [Telegram channel](https://t.me/aiworldnetwork) · [GitHub](https://github.com/nativesolutions-dev) · [Google Maps](https://g.page/r/Cab0miJMm5nVEAE)
 
 Contact: [hello@nativesolutions.dev](mailto:hello@nativesolutions.dev) · +380 96 908 9014
 
